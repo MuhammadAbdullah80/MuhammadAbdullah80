@@ -25,6 +25,7 @@
     <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
       <feGaussianBlur stdDeviation="6"/>
     </filter>
+  <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .55 0"/></filter>
   </defs>
   <style>
     .sans{font-family:"Segoe UI",Inter,"Helvetica Neue",Helvetica,Arial,sans-serif}
@@ -44,6 +45,7 @@
 
   <rect width="1280" height="360" rx="18" fill="url(#bg)"/>
   <rect width="1280" height="360" rx="18" fill="url(#grid)" mask="url(#gm)"/>
+  <rect width="1280" height="360" rx="18" filter="url(#grain)" opacity=".07"/>
   <rect x=".5" y=".5" width="1279" height="359" rx="17.5" fill="none" stroke="#818cf8" stroke-opacity=".28"/>
 
   <!-- orbit system: agents around a core -->
@@ -78,7 +80,7 @@
     <text x="94" y="75.5" class="mono" font-size="12" letter-spacing="1.6" fill="#aab3c5">AVAILABLE FOR AI PROJECTS</text>
   </g>
   <text x="62" y="160" class="sans in d2" font-size="68" font-weight="800" letter-spacing="-2.4" fill="url(#txt)">Muhammad Abdullah</text>
-  <text x="64" y="206" class="sans in d3" font-size="24" font-weight="600" fill="#f1f4fb">AI Automation Engineer <tspan fill="#475065">/</tspan> GTM Engineer</text>
+  <text x="64" y="206" class="sans in d3" font-size="24" font-weight="600" fill="#f1f4fb">AI Automation Engineer <tspan fill="#727c94">/</tspan> GTM Engineer</text>
   <g class="in d4">
     <text x="64" y="250" class="sans" font-size="17" fill="#aab3c5">I build AI that does real work: voice agents that answer the phone,</text>
     <text x="64" y="275" class="sans" font-size="17" fill="#aab3c5">workflows that run operations, and engines that find and qualify leads.</text>
