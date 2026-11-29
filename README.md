@@ -15,8 +15,6 @@ I build AI systems that businesses run every day, not demos. Voice receptionists
 - **Study:** BS Computer Science at FAST NUCES, Islamabad (2024 to 2028), and TA for COAL
 - **Clients in:** the US, the UK, Europe and Africa
 
-<img src="assets/numbers.svg" width="100%" alt="25+ AI systems live. 96% of calls resolved with no human. 620+ n8n nodes in production. 15 certifications.">
-
 ### `$ git log --career`
 
 <img src="assets/timeline.svg" width="100%" alt="Career timeline. Now: co-founder and lead engineer at 5 AM Solution since Sep 2026; AI Automation Expert at THE 10X AGENCY and AI Automation Engineer Intern at Trilles AI since Jun 2026; Agentic AI Developer at SetupMyBusiness since May 2026; freelance since 2025. Before: Automation Engineer at Tashi Tech, Oct 2025 to Aug 2026; interns at Leverify and Velocity Solutions in 2023. BS Computer Science at FAST NUCES, 2024 to 2028.">
