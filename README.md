@@ -1,4 +1,4 @@
-<a href="https://abdullah.5amsolution.com"><img src="assets/header.svg" width="100%" alt="Muhammad Abdullah. AI Automation Engineer and GTM Engineer. I build AI that does real work."></a>
+<a href="https://abdullah.5amsolution.com"><img src="assets/banner.svg" width="100%" alt="Muhammad Abdullah. AI Automation Engineer and GTM Engineer. I build AI that does real work."></a>
 
 <p align="center">
   <a href="https://abdullah.5amsolution.com"><img src="https://img.shields.io/badge/Portfolio-abdullah.5amsolution.com-22d3ee?style=for-the-badge&labelColor=0a0d1f" alt="Portfolio"></a>
@@ -15,7 +15,7 @@ I build AI systems that businesses run every day, not demos. Voice receptionists
 - **Study:** BS Computer Science at FAST NUCES, Islamabad (2024 to 2028), and TA for COAL
 - **Clients in:** the US, the UK, Europe and Africa
 
-<img src="assets/numbers.svg" width="100%" alt="25+ AI systems live. 96% of calls resolved with no human. 620+ n8n nodes in production. 15 certifications.">
+<img src="assets/stats.svg" width="100%" alt="25+ AI systems live. 96% of calls resolved with no human. 620+ n8n nodes in production. 15 certifications.">
 
 ### `$ ls ~/work`
 
