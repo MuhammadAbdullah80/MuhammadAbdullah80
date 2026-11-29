@@ -17,17 +17,26 @@ I build AI systems that businesses run every day, not demos. Voice receptionists
 
 <img src="assets/numbers.svg" width="100%" alt="25+ AI systems live. 96% of calls resolved with no human. 620+ n8n nodes in production. 15 certifications.">
 
+### `$ git log --career`
+
+<img src="assets/timeline.svg" width="100%" alt="Career timeline. Now: co-founder and lead engineer at 5 AM Solution since Sep 2026; AI Automation Expert at THE 10X AGENCY and AI Automation Engineer Intern at Trilles AI since Jun 2026; Agentic AI Developer at SetupMyBusiness since May 2026; freelance since 2025. Before: Automation Engineer at Tashi Tech, Oct 2025 to Aug 2026; interns at Leverify and Velocity Solutions in 2023. BS Computer Science at FAST NUCES, 2024 to 2028.">
+
 ### `$ ls ~/work`
 
-| | What it does | Built with |
-|---|---|---|
-| **Emma, AI voice receptionist** | Client intake for SJ Law, Kansas. Resolves **96%** of inbound calls with no human, about **247 a day**, **4.8s** average response. CRM lookups, triage, warm transfers, SMS confirmations. | VAPI, Twilio, n8n, HubSpot |
-| **SMB Dashboard** | SetupMyBusiness's lead generation platform. Sources Google Maps leads, ranks each one with Claude, runs 6-step email and SMS sequences with reply and bounce webhooks. | FastAPI, Next.js 15, Supabase, Claude |
-| **AI Business Automation Suite** | A 6-module GTM system and custom CRM for OLM Media: AI-qualified leads, onboarding, drips, AI replies, churn prediction, Meta ads. Cut delivery time **40 to 60%**. | n8n, OpenAI, Notion, Stripe |
-| **18 production workflows** | **620+ nodes** at Tashi Tech for US, UK and EU clients: voice booking, email AI, a RAG concierge, CRM routing, and hiring automation with rubric screening. | n8n, Gemini, LiveKit, Pipedrive |
-| **Voice booking agents** | AI phone and SMS agents for dental clinics, car dealers and car rentals, booking straight into the calendar. | VAPI, Twilio, n8n |
-| **LeadGen System** | 5 AM's outbound engine: Maps sourcing, website scoring, a 3-provider verification waterfall, Claude copy, Gemini classification, and a Next.js CRM. **450+ tests.** | Python, FastAPI, Next.js, Supabase |
-| **WestBridge Academy** | Tutoring SaaS, as co-founding engineer. Recorded lessons feed an AI pipeline that writes summaries, quizzes and revision notes. | Next.js, Postgres, Drizzle, Inngest |
+<p>
+  <a href="https://abdullah.5amsolution.com"><img src="assets/card-emma.svg" width="49%" alt="Emma, AI voice receptionist for SJ Law, Kansas. 96% of inbound calls resolved with no human, about 247 a day, 4.8s average response. VAPI, Twilio, n8n, HubSpot."></a>
+  <a href="https://github.com/MuhammadAbdullah80/synth-scale"><img src="assets/card-synth.svg" width="49%" alt="synth-scale, open source. 50,000 linked rows in 2.0s with zero constraint violations, from a Postgres schema."></a>
+</p>
+<p>
+  <a href="https://abdullah.5amsolution.com"><img src="assets/card-smb.svg" width="49%" alt="SMB Dashboard for SetupMyBusiness. Google Maps sourcing, every lead ranked by Claude, 6-step email and SMS sequences. FastAPI, Next.js 15, Supabase."></a>
+  <a href="https://abdullah.5amsolution.com"><img src="assets/card-olm.svg" width="49%" alt="AI Business Automation Suite for OLM Media. Six modules, 40 to 60% less delivery time. n8n, OpenAI, Notion, Stripe."></a>
+</p>
+<p>
+  <a href="https://abdullah.5amsolution.com"><img src="assets/card-ttc.svg" width="49%" alt="18 production workflows at Tashi Tech, 620+ n8n nodes for US, UK and EU clients."></a>
+  <a href="https://github.com/5amsolution"><img src="assets/card-leadgen.svg" width="49%" alt="LeadGen System for 5 AM Solution. Maps sourcing, site scoring, 3-provider email verification, a Next.js CRM, 450+ tests."></a>
+</p>
+
+**Also shipped:** voice booking agents for dental clinics, car dealers and rentals · **WestBridge Academy**, a tutoring SaaS where recorded lessons become AI summaries, quizzes and revision notes (co-founding engineer)
 
 ### `$ ls ~/open-source`
 
