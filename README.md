@@ -1,43 +1,53 @@
-<a href="https://abdullah.5amsolution.com"><img src="assets/banner.svg" width="100%" alt="Muhammad Abdullah. AI Automation Engineer and GTM Engineer. I build AI that does real work."></a>
+<p>
+<a href="https://abdullah.5amsolution.com">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg">
+    <img src="assets/hero.svg" width="100%" alt="Muhammad Abdullah. AI Automation Engineer and GTM Engineer. I build AI that does real work: it answers the phone, runs operations and finds customers.">
+  </picture>
+</a>
+</p>
 
 <p align="center">
-  <a href="https://abdullah.5amsolution.com"><img src="https://img.shields.io/badge/Portfolio-abdullah.5amsolution.com-22d3ee?style=for-the-badge&labelColor=0a0d1f" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/muhammad-abdullah-91b83624b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-818cf8?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a0d1f" alt="LinkedIn"></a>
-  <a href="https://github.com/5amsolution"><img src="https://img.shields.io/badge/Co--founder-5%20AM%20Solution-f67005?style=for-the-badge&labelColor=0a0d1f" alt="5 AM Solution"></a>
+  <a href="https://abdullah.5amsolution.com"><img src="https://img.shields.io/badge/Portfolio-22d3ee?style=for-the-badge&logo=googlechrome&logoColor=0a0d1f" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/muhammad-abdullah-91b83624b/"><img src="https://img.shields.io/badge/LinkedIn-2b3268?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://github.com/5amsolution"><img src="https://img.shields.io/badge/5%20AM%20Solution-2b3268?style=for-the-badge&logo=github&logoColor=white" alt="5 AM Solution on GitHub"></a>
+  <a href="mailto:abdullah@5amsolution.org"><img src="https://img.shields.io/badge/Email-2b3268?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"></a>
 </p>
 
 ### `$ whoami`
 
-I build AI systems that businesses run every day, not demos. Voice receptionists that pick up the phone, n8n workflows that run operations, and outbound engines that find, verify and qualify leads.
+I build AI systems that businesses run every day, not demos.
 
-- **Now:** co-founder and lead engineer at [**5 AM Solution**](https://github.com/5amsolution), building AI receptionists and WhatsApp assistants for trades in the US and UAE
-- **Also:** AI Automation at THE 10X AGENCY, Trilles AI and SetupMyBusiness (remote, part-time)
-- **Study:** BS Computer Science at FAST NUCES, Islamabad (2024 to 2028), and TA for COAL
-- **Clients in:** the US, the UK, Europe and Africa
+- **Co-founder and lead engineer at [5 AM Solution](https://github.com/5amsolution)**, building AI receptionists, chat assistants and automations for small businesses
+- **AI automation** at THE 10X AGENCY, Trilles AI and SetupMyBusiness, remote and part-time
+- **BS Computer Science** at FAST NUCES, Islamabad (2024 to 2028), and teaching assistant for assembly language (COAL)
+- **Clients** in the US, Canada, the UK and Europe
 
-<img src="assets/stats.svg" width="100%" alt="25+ AI systems live. 96% of calls resolved with no human. 620+ n8n nodes in production. 15 certifications.">
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/numbers-mobile.svg">
+  <img src="assets/numbers.svg" width="100%" alt="25+ AI systems built and live for clients. 96% of calls handled by one voice agent with no human. 620+ n8n nodes running in production. 15 certifications, including AWS and n8n.">
+</picture>
 
 ### `$ ls ~/work`
 
-| | What it does | Built with |
-|---|---|---|
-| **Emma, AI voice receptionist** | Client intake for SJ Law, Kansas. Resolves **96%** of inbound calls with no human, about **247 a day**, **4.8s** average response. CRM lookups, triage, warm transfers, SMS confirmations. | VAPI, Twilio, n8n, HubSpot |
-| **SMB Dashboard** | SetupMyBusiness's lead generation platform. Sources Google Maps leads, ranks each one with Claude, runs 6-step email and SMS sequences with reply and bounce webhooks. | FastAPI, Next.js 15, Supabase, Claude |
-| **AI Business Automation Suite** | A 6-module GTM system and custom CRM for OLM Media: AI-qualified leads, onboarding, drips, AI replies, churn prediction, Meta ads. Cut delivery time **40 to 60%**. | n8n, OpenAI, Notion, Stripe |
-| **18 production workflows** | **620+ nodes** at Tashi Tech for US, UK and EU clients: voice booking, email AI, a RAG concierge, CRM routing, and hiring automation with rubric screening. | n8n, Gemini, LiveKit, Pipedrive |
-| **Voice booking agents** | AI phone and SMS agents for dental clinics, car dealers and car rentals, booking straight into the calendar. | VAPI, Twilio, n8n |
-| **LeadGen System** | 5 AM's outbound engine: Maps sourcing, website scoring, a 3-provider verification waterfall, Claude copy, Gemini classification, and a Next.js CRM. **450+ tests.** | Python, FastAPI, Next.js, Supabase |
-| **WestBridge Academy** | Tutoring SaaS, as co-founding engineer. Recorded lessons feed an AI pipeline that writes summaries, quizzes and revision notes. | Next.js, Postgres, Drizzle, Inngest |
+| Project | What it does |
+|---|---|
+| **AI voice receptionist**<br><sub>US law firm</sub> | Handles **96%** of inbound calls with no human, about **247 a day**, at a **4.8s** average response. Looks callers up in the CRM, triages, transfers and confirms by text.<br><sub>VAPI · Twilio · n8n · HubSpot</sub> |
+| **Lead generation dashboard**<br><sub>SetupMyBusiness</sub> | Finds businesses on Google Maps, ranks each one with Claude, then runs 6-step email and SMS sequences.<br><sub>FastAPI · Next.js 15 · Supabase · Claude</sub> |
+| **Business automation suite**<br><sub>Media agency</sub> | Six modules plus a custom CRM: lead qualification, onboarding, AI replies, churn prediction and Meta ads. Cut delivery time **40 to 60%**.<br><sub>n8n · OpenAI · Notion · Stripe</sub> |
+| **18 production workflows**<br><sub>Tashi Tech</sub> | **620+ nodes** for US, UK and EU clients: voice booking, email AI, a RAG concierge, CRM routing and applicant screening.<br><sub>n8n · Gemini · LiveKit · Pipedrive</sub> |
+| **LeadGen System**<br><sub>5 AM Solution</sub> | Outbound engine: sourcing, website scoring, a 3-provider email verification waterfall, AI copy and a CRM. **450+ tests.**<br><sub>Python · FastAPI · Next.js · Supabase</sub> |
+| **WestBridge Academy**<br><sub>Co-founding engineer</sub> | Tutoring SaaS. Recorded lessons become summaries, quizzes and revision notes.<br><sub>Next.js · Postgres · Drizzle · Inngest</sub> |
 
 ### `$ ls ~/open-source`
 
 | Repo | What it does |
 |---|---|
-| [**synth-scale**](https://github.com/MuhammadAbdullah80/synth-scale) | Paste a Postgres or Supabase schema, get thousands of realistic, linked rows. **50,000 rows in 2.0s, zero constraint violations**, byte-identical on every run. [Live](https://synth-scale-ashen.vercel.app) |
-| [**n8n-Backup-Workflows**](https://github.com/MuhammadAbdullah80/n8n-Backup-Workflows) | Backs up every n8n workflow automatically. Used across the n8n community. |
-| [**wa-readonly-mcp**](https://github.com/MuhammadAbdullah80/wa-readonly-mcp) | Gives Claude Code read-only access to WhatsApp. Pure Node MCP server, no native builds, never sends. |
-| [**quakenet-q**](https://github.com/MuhammadAbdullah80/quakenet-q) | Hybrid QAOA placement of portable seismometers after an earthquake. Qiskit Fall Fest 2026. [Live console](https://quakenet-q.vercel.app) |
-| [**openapply**](https://github.com/MuhammadAbdullah80/openapply) | Free, open-source AI job search and application assistant. Bring your own AI key. |
+| [**n8n-Backup-Workflows**](https://github.com/MuhammadAbdullah80/n8n-Backup-Workflows)<br><img src="https://img.shields.io/github/stars/MuhammadAbdullah80/n8n-Backup-Workflows?style=flat&label=stars&color=818cf8&labelColor=0a0d1f" alt="GitHub stars"> | Backs up all your n8n workflows automatically. |
+| [**synth-scale**](https://github.com/MuhammadAbdullah80/synth-scale)<br><img src="https://img.shields.io/github/stars/MuhammadAbdullah80/synth-scale?style=flat&label=stars&color=818cf8&labelColor=0a0d1f" alt="GitHub stars"> | Paste a Postgres or Supabase schema, get realistic, linked rows. **50,000 rows in 2.0s, zero constraint violations**, identical on every run. [Try it live](https://synth-scale-ashen.vercel.app) |
+| [**wa-readonly-mcp**](https://github.com/MuhammadAbdullah80/wa-readonly-mcp) | Gives Claude Code read-only access to WhatsApp. Pure Node MCP server that never sends. |
+| [**quakenet-q**](https://github.com/MuhammadAbdullah80/quakenet-q) | Decides where to place portable seismometers after an earthquake, with hybrid quantum optimisation (QAOA). Qiskit Fall Fest 2026. [Live console](https://quakenet-q.vercel.app) |
+| [**openapply**](https://github.com/MuhammadAbdullah80/openapply) | AI job search and application assistant. Bring your own AI key. |
 
 <details>
 <summary><b>Small libraries, one per language, no dependencies</b></summary>
@@ -74,22 +84,19 @@ I build AI systems that businesses run every day, not demos. Voice receptionists
 ### `$ cat stack.txt`
 
 <p>
-  <img src="https://skillicons.dev/icons?i=py,ts,js,cpp,rust,dart,react,nextjs,nodejs,fastapi,flask,supabase,postgres,docker,aws,vercel,githubactions,tensorflow&theme=dark&perline=18" alt="Python, TypeScript, JavaScript, C++, Rust, Dart, React, Next.js, Node.js, FastAPI, Flask, Supabase, Postgres, Docker, AWS, Vercel, GitHub Actions, TensorFlow">
+  <img src="https://skillicons.dev/icons?i=py,ts,js,cpp,rust,dart,react,nextjs,nodejs,fastapi,flask,supabase,postgres,docker,aws,vercel,githubactions,tensorflow&theme=dark&perline=9" alt="Python, TypeScript, JavaScript, C++, Rust, Dart, React, Next.js, Node.js, FastAPI, Flask, Supabase, Postgres, Docker, AWS, Vercel, GitHub Actions, TensorFlow">
 </p>
 
-| | |
+| Area | Tools |
 |---|---|
-| **AI and agents** | Claude API, Claude Code, OpenAI, Gemini, LangChain, LangGraph, MCP, RAG, multi-agent systems |
-| **Automation** | n8n, Make, Zapier, VAPI, Twilio, LiveKit, webhooks, REST APIs |
-| **GTM and CRM** | HubSpot, Pipedrive, GoHighLevel, Instantly, HeyReach, Apollo, deliverability (SPF, DKIM, DMARC) |
-| **Web and data** | FastAPI, Next.js, React, Supabase, PostgreSQL, Power BI, Looker Studio |
-| **Cloud** | AWS, Vercel, Railway, Docker, GitHub Actions, Nginx |
+| **AI and agents** | Claude API, Claude Code, OpenAI, Gemini, LangChain, LangGraph, MCP, RAG |
+| **Automation** | n8n, Make, Zapier, VAPI, Twilio, LiveKit |
+| **GTM and CRM** | HubSpot, Pipedrive, GoHighLevel, Instantly, HeyReach, Apollo, email deliverability |
 
 ### `$ cat off-keyboard.txt`
 
-- **Head of Agentika 2.0**, the AI agents hackathon at NaSCon '26: **192 registrations from 22 institutions**, **74 teams** shipped deployed projects, and an international sponsor brought in
-- Sponsorship at Takhleeq Society and NaSCon '25, finance at FAST Computing Society
-- **Certified:** AWS Cloud Practitioner, n8n Certified, Google AI Essentials, DeepLearning.AI, Vanderbilt Prompt Engineering, and more
+- **Head of Agentika 2.0**, the AI agents hackathon at NaSCon '26: **192 registrations from 22 institutions**, and **74 teams** shipped a deployed project
+- **Certified:** AWS Cloud Practitioner, n8n, Google AI Essentials, DeepLearning.AI and Vanderbilt Prompt Engineering
 
 <br>
 
