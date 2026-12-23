@@ -1,17 +1,19 @@
 <p>
 <a href="https://abdullah.5amsolution.com">
   <picture>
-    <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg">
-    <img src="assets/hero.svg" width="100%" alt="Muhammad Abdullah. AI Automation Engineer and GTM Engineer. I build AI that does real work: it answers the phone, runs operations and finds customers.">
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/portrait-mobile-still.webp">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/portrait-still.webp">
+    <source media="(max-width: 600px)" srcset="assets/portrait-mobile.webp">
+    <img src="assets/portrait.webp" width="100%" alt="Muhammad Abdullah, AI automation and GTM engineer. I build AI that answers the phone, runs operations and finds customers. Beside the name, a portrait made of glowing orange dots.">
   </picture>
 </a>
 </p>
 
 <p align="center">
-  <a href="https://abdullah.5amsolution.com"><img src="https://img.shields.io/badge/Portfolio-22d3ee?style=for-the-badge&logo=googlechrome&logoColor=0a0d1f" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/muhammad-abdullah-91b83624b/"><img src="https://img.shields.io/badge/LinkedIn-2b3268?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="https://github.com/5amsolution"><img src="https://img.shields.io/badge/5%20AM%20Solution-2b3268?style=for-the-badge&logo=github&logoColor=white" alt="5 AM Solution on GitHub"></a>
-  <a href="mailto:abdullah@5amsolution.org"><img src="https://img.shields.io/badge/Email-2b3268?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"></a>
+  <a href="https://abdullah.5amsolution.com"><img src="https://img.shields.io/badge/Portfolio-ff4d17?style=for-the-badge&logo=googlechrome&logoColor=0a0a0c" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/muhammad-abdullah-91b83624b/"><img src="https://img.shields.io/badge/LinkedIn-2a1a14?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://github.com/5amsolution"><img src="https://img.shields.io/badge/5%20AM%20Solution-2a1a14?style=for-the-badge&logo=github&logoColor=white" alt="5 AM Solution on GitHub"></a>
+  <a href="mailto:abdullah@5amsolution.org"><img src="https://img.shields.io/badge/Email-2a1a14?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"></a>
 </p>
 
 ### `$ whoami`
@@ -24,8 +26,8 @@ I build AI systems that businesses run every day, not demos.
 - **Clients** in the US, Canada, the UK and Europe
 
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/numbers-mobile.svg">
-  <img src="assets/numbers.svg" width="100%" alt="25+ AI systems built and live for clients. 96% of calls handled by one voice agent with no human. 620+ n8n nodes running in production. 15 certifications, including AWS and n8n.">
+  <source media="(max-width: 600px)" srcset="assets/numbers-ember-mobile.svg">
+  <img src="assets/numbers-ember.svg" width="100%" alt="25+ AI systems built and live for clients. 96% of calls handled by one voice agent with no human. 620+ n8n nodes running in production. 15 certifications, including AWS and n8n.">
 </picture>
 
 ### `$ ls ~/work`
@@ -43,8 +45,8 @@ I build AI systems that businesses run every day, not demos.
 
 | Repo | What it does |
 |---|---|
-| [**n8n-Backup-Workflows**](https://github.com/MuhammadAbdullah80/n8n-Backup-Workflows)<br><img src="https://img.shields.io/github/stars/MuhammadAbdullah80/n8n-Backup-Workflows?style=flat&label=stars&color=818cf8&labelColor=0a0d1f" alt="GitHub stars"> | Backs up all your n8n workflows automatically. |
-| [**synth-scale**](https://github.com/MuhammadAbdullah80/synth-scale)<br><img src="https://img.shields.io/github/stars/MuhammadAbdullah80/synth-scale?style=flat&label=stars&color=818cf8&labelColor=0a0d1f" alt="GitHub stars"> | Paste a Postgres or Supabase schema, get realistic, linked rows. **50,000 rows in 2.0s, zero constraint violations**, identical on every run. [Try it live](https://synth-scale-ashen.vercel.app) |
+| [**n8n-Backup-Workflows**](https://github.com/MuhammadAbdullah80/n8n-Backup-Workflows)<br><img src="https://img.shields.io/github/stars/MuhammadAbdullah80/n8n-Backup-Workflows?style=flat&label=stars&color=ff4d17&labelColor=0a0d1f" alt="GitHub stars"> | Backs up all your n8n workflows automatically. |
+| [**synth-scale**](https://github.com/MuhammadAbdullah80/synth-scale)<br><img src="https://img.shields.io/github/stars/MuhammadAbdullah80/synth-scale?style=flat&label=stars&color=ff4d17&labelColor=0a0d1f" alt="GitHub stars"> | Paste a Postgres or Supabase schema, get realistic, linked rows. **50,000 rows in 2.0s, zero constraint violations**, identical on every run. [Try it live](https://synth-scale-ashen.vercel.app) |
 | [**wa-readonly-mcp**](https://github.com/MuhammadAbdullah80/wa-readonly-mcp) | Gives Claude Code read-only access to WhatsApp. Pure Node MCP server that never sends. |
 | [**quakenet-q**](https://github.com/MuhammadAbdullah80/quakenet-q) | Decides where to place portable seismometers after an earthquake, with hybrid quantum optimisation (QAOA). Qiskit Fall Fest 2026. [Live console](https://quakenet-q.vercel.app) |
 | [**openapply**](https://github.com/MuhammadAbdullah80/openapply) | AI job search and application assistant. Bring your own AI key. |
