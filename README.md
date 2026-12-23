@@ -20,7 +20,7 @@
 
 I build AI systems that businesses run every day, not demos.
 
-- **Co-founder and lead engineer at [5 AM Solution](https://github.com/5amsolution)**, building AI receptionists, chat assistants and automations for small businesses
+- **Co-founder and lead engineer at [5 AM Solution](https://github.com/5amsolution)**, building AI that does small businesses' busywork: an AI front desk, lead follow-up and automations
 - **AI automation** at THE 10X AGENCY, Trilles AI and SetupMyBusiness, remote and part-time
 - **BS Computer Science** at FAST NUCES, Islamabad (2024 to 2028), and teaching assistant for assembly language (COAL)
 - **Clients** in the US, Canada, the UK and Europe
