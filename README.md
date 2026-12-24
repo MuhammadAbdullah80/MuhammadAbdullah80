@@ -27,18 +27,18 @@ I build AI systems that businesses run every day, not demos.
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/numbers-ember-mobile.svg">
-  <img src="assets/numbers-ember.svg" width="100%" alt="25+ AI systems built and live for clients. 96% of calls handled by one voice agent with no human. 620+ n8n nodes running in production. 15 certifications, including AWS and n8n.">
+  <img src="assets/numbers-ember.svg" width="100%" alt="25+ AI systems built and live for clients. 2,146 calls answered by one voice agent. 620+ n8n nodes running in production. 15 certifications, including AWS and n8n.">
 </picture>
 
 ### `$ ls ~/work`
 
 | Project | What it does |
 |---|---|
-| **AI voice receptionist**<br><sub>US law firm</sub> | Handles **96%** of inbound calls with no human, about **247 a day**, at a **4.8s** average response. Looks callers up in the CRM, triages, transfers and confirms by text.<br><sub>VAPI · Twilio · n8n · HubSpot</sub> |
+| **AI voice receptionist**<br><sub>US manufacturer</sub> | **2,146 calls answered** in 13 months, picking up **98.9%** of them. Finds the product, quotes the price, texts the link and logs the call in the CRM. [How it works](https://abdullah.5amsolution.com/work/phone-receptionist)<br><sub>VAPI · Twilio · n8n · HubSpot</sub> |
 | **Lead generation dashboard**<br><sub>SetupMyBusiness</sub> | Finds businesses on Google Maps, ranks each one with Claude, then runs 6-step email and SMS sequences.<br><sub>FastAPI · Next.js 15 · Supabase · Claude</sub> |
 | **Business automation suite**<br><sub>Media agency</sub> | Six modules plus a custom CRM: lead qualification, onboarding, AI replies, churn prediction and Meta ads. Cut delivery time **40 to 60%**.<br><sub>n8n · OpenAI · Notion · Stripe</sub> |
 | **18 production workflows**<br><sub>Tashi Tech</sub> | **620+ nodes** for US, UK and EU clients: voice booking, email AI, a RAG concierge, CRM routing and applicant screening.<br><sub>n8n · Gemini · LiveKit · Pipedrive</sub> |
-| **LeadGen System**<br><sub>5 AM Solution</sub> | Outbound engine: sourcing, website scoring, a 3-provider email verification waterfall, AI copy and a CRM. **450+ tests.**<br><sub>Python · FastAPI · Next.js · Supabase</sub> |
+| **LeadGen System**<br><sub>5 AM Solution</sub> | Outbound engine: sourcing, website scoring, a 3-provider email verification waterfall, AI copy and a CRM. **1,500+ tests.**<br><sub>Python · FastAPI · Next.js · Supabase</sub> |
 | **WestBridge Academy**<br><sub>Co-founding engineer</sub> | Tutoring SaaS. Recorded lessons become summaries, quizzes and revision notes.<br><sub>Next.js · Postgres · Drizzle · Inngest</sub> |
 
 ### `$ ls ~/open-source`
